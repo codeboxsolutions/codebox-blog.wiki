@@ -22,3 +22,6 @@ but this approach has some problems. apply these fix:
 * use plugin https://github.com/smerrill/vagrant-gatling-rsync
 
 for rails development: disable asset debug mode.
+
+this setup is one-way sync, from host to guest. to sync file changes from guest to host, use scp
+scp vagrant@<vagrant_machine_ip_address>:<guest_file_path> <host_file_path>
