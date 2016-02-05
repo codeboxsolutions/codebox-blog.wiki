@@ -26,3 +26,6 @@ for rails development: disable asset debug mode.
 this setup is one-way sync, from host to guest. to sync file changes from guest to host, use scp
 
 `scp vagrant@<vagrant_machine_ip_address>:<guest_file_path> <host_file_path>`
+
+http://www.dotnetmafia.com/blogs/dotnettipoftheday/archive/2010/09/22/fix-high-guest-cpu-utilization-in-virtualbox-by-disabling-nested-paging.aspx
+https://www.virtualbox.org/ticket/14137 —> the 2 last comments
